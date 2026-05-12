@@ -1,0 +1,72 @@
+🌹 ROMANTIC APOLOGY WEBSITE — PLAN
+====================================
+
+TECH STACK:
+- Next.js 14+ with App Router
+- TypeScript
+- Tailwind CSS
+- Framer Motion (animations)
+- canvas-confetti (forgiveness celebration)
+
+ENV VARIABLES (.env.local):
+  NEXT_PUBLIC_HER_NAME=My Love
+  NEXT_PUBLIC_MY_NAME=Vishal
+
+SECTIONS:
+┌─────────┬─────────────────────────────────────────────────────┐
+│  #      │  Section                                            │
+├─────────┼─────────────────────────────────────────────────────┤
+│  1      │  HERO — Full-screen apology with floating hearts    │
+│         │  gradient background, her name displayed            │
+├─────────┼─────────────────────────────────────────────────────┤
+│  2      │  GRATITUDE — Scroll-triggered list of things I'm    │
+│         │  grateful for about her (fade-in animations)        │
+├─────────┼─────────────────────────────────────────────────────┤
+│  3      │  LOVE LETTER — Typewriter-effect heartfelt letter   │
+│         │  acknowledging mood swings, periods, insensitivity  │
+├─────────┼─────────────────────────────────────────────────────┤
+│  4      │  OUR MEMORIES — Polaroid-style photo cards (can be  │
+│         │  customized with actual photos later)               │
+├─────────┼─────────────────────────────────────────────────────┤
+│  5      │  PROMISES — Animated cards with promises I make     │
+├─────────┼─────────────────────────────────────────────────────┤
+│  6      │  FORGIVENESS — "Will you forgive me?" interactive   │
+│         │  buttons (Yes = confetti, No = playful dodge)       │
+├─────────┼─────────────────────────────────────────────────────┤
+│  7      │  FOOTER — Sweet closing line with both names        │
+└─────────┴─────────────────────────────────────────────────────┘
+
+DESIGN TOKENS:
+- Colors: rose-300, pink-400, red-400, warm-white, rose-900
+- Fonts: Playfair Display (headings), Inter or Lora (body)
+- Background: linear gradient (rose/white/pink)
+- Animations: fade-in on scroll, floating particles, heart pulse
+
+INTERACTIVE ELEMENTS:
+- Floating/bouncing heart particles (canvas or CSS)
+- Scroll-triggered reveal animations (Framer Motion)
+- Typewriter text effect on love letter
+- Forgive button → confetti explosion (canvas-confetti)
+- No button → playful dodge movement
+
+FILE STRUCTURE:
+love2/
+├── .env.local
+├── package.json
+├── next.config.ts
+├── tsconfig.json
+├── postcss.config.mjs
+├── tailwind.config.ts
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   └── globals.css
+│   └── components/
+│       ├── FloatingHearts.tsx
+│       ├── Hero.tsx
+│       ├── Gratitude.tsx
+│       ├── LoveLetter.tsx
+│       ├── PromiseSection.tsx
+│       ├── Forgiveness.tsx
+│       └── Footer.tsx
